@@ -1,0 +1,2 @@
+# Things to note
+The Brookline arcgis(?) layers exist [here](http://gisweb.brooklinema.gov/arcgis/rest/services/MyGov/GovernmentServices/MapServer). This will show you the available apis we can utilize.

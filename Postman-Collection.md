@@ -1,1 +1,1 @@
-https://github.com/jaumb/BrooklineVoiceApp/blob/postman-collection/Brookline%20Arcgis%20Server.postman_collection.json
+Import [this collection](https://github.com/jaumb/BrooklineVoiceApp/blob/postman-collection/Brookline%20Arcgis%20Server.postman_collection.json).
